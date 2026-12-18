@@ -1,7 +1,13 @@
 # MIRAGE
 
-Official implementation of the paper:
-**[Escaping the euclidean void: Manifold-informed flow matching for sequential recommendation](https://arxiv.org/abs/2607.23762)**.
+[![KDD 2027](https://img.shields.io/badge/KDD-2027-blue.svg)](https://doi.org/10.1145/3862868.3871302)
+[![arXiv](https://img.shields.io/badge/arXiv-2607.23762-b31b1b.svg)](https://arxiv.org/abs/2607.23762)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25379755.svg)](https://doi.org/10.5281/zenodo.25379755)
+
+Official implementation of the KDD 2027 (Research Track) paper:
+**[Escaping the Euclidean Void: Manifold-Informed Flow Matching for Sequential Recommendation](https://arxiv.org/abs/2607.23762)**.
+
+> **Resource Availability (KDD 2027):** The archival source code of this paper is permanently hosted on Zenodo at [https://doi.org/10.5281/zenodo.25379755](https://doi.org/10.5281/zenodo.25379755).
 
 MIRAGE is a manifold-informed rectification framework for accelerated generation of embeddings in sequential recommendation. This repository contains the core model implementation, processed splits for the four benchmark datasets (Beauty, Sports, Toys, CDs), prebuilt item-graph KNN caches, and reproduction scripts.
 
@@ -119,10 +125,10 @@ python -m unittest discover -s tests -v
 If you find this work useful in your research, please consider citing:
 
 ```bibtex
-@article{fang2026escaping,
-  title={Escaping the euclidean void: Manifold-informed flow matching for sequential recommendation},
+@inproceedings{fang2027escaping,
+  title={Escaping the Euclidean Void: Manifold-Informed Flow Matching for Sequential Recommendation},
   author={Fang, Dengzhao and Gao, Jingtong and Li, Yu and Zhao, Xiangyu and Chang, Yi},
-  journal={arXiv preprint arXiv:2607.23762},
-  year={2026}
+  booktitle={Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27)},
+  year={2027},
+  doi={10.1145/3862868.3871302}
 }
-```
